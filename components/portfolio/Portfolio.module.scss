@@ -1,0 +1,353 @@
+
+$gold: #b49a72;
+$white: #ede8df;
+$dark: #151412;
+
+// Portfolio
+
+.portfolio {
+  padding: 40px 0 48px;
+
+  background: $dark;
+  color: $white;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+// Heading
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+
+  margin-bottom: 28px;
+}
+
+.title {
+  margin: 0;
+
+  font-family: 'Times New Roman', serif;
+  font-size: clamp(42px, 4vw, 64px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+.description {
+  margin: 0;
+
+  color: rgba($white, 0.8);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+// View portfolio link
+
+.link {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  flex-shrink: 0;
+
+  margin-left: auto;
+  padding-bottom: 6px;
+
+  color: $gold;
+  font-size: 14px;
+  text-decoration: none;
+
+  border-bottom: 1px solid rgba($gold, 0.5);
+
+  transition: color 0.3s ease;
+
+  svg {
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+  }
+
+  &:hover {
+    color: $white;
+
+    svg {
+      transform: translateX(4px);
+    }
+  }
+}
+
+// Gallery
+
+.gallery {
+  position: relative;
+}
+
+.viewport {
+  overflow: hidden;
+}
+
+.track {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.imageWrapper {
+  position: relative;
+
+  aspect-ratio: 1.4;
+  overflow: hidden;
+
+  background: #201e1a;
+}
+
+.image {
+  object-fit: cover;
+
+  filter: brightness(0.85) saturate(0.85);
+
+  transition:
+    transform 0.6s ease,
+    filter 0.6s ease;
+}
+
+@media (hover: hover) {
+  .imageWrapper:hover {
+    .image {
+      transform: scale(1.05);
+      filter: brightness(1) saturate(1);
+    }
+  }
+}
+
+// Mobile controls
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  padding: 0;
+
+  border: 1px solid rgba($white, 0.6);
+  border-radius: 50%;
+
+  background: rgba($dark, 0.65);
+  backdrop-filter: blur(6px);
+
+  color: $white;
+  cursor: pointer;
+
+  transform: translateY(-50%);
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+
+  &:hover {
+    background: rgba($dark, 0.9);
+    border-color: $gold;
+  }
+}
+
+.prev {
+  left: 12px;
+}
+
+.next {
+  right: 12px;
+}
+
+// Pagination
+
+.pagination {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  margin-top: 16px;
+}
+
+.dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 24px;
+  height: 24px;
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+
+  &::before {
+    content: '';
+
+    width: 8px;
+    height: 8px;
+
+    border: 1px solid rgba($white, 0.5);
+    border-radius: 50%;
+
+    background: transparent;
+
+    transition:
+      background 0.25s ease,
+      border-color 0.25s ease;
+  }
+}
+
+.dotActive {
+  &::before {
+    background: $gold;
+    border-color: $gold;
+  }
+}
+
+// Keyboard accessibility
+
+.link,
+.arrow,
+.dot {
+  &:focus-visible {
+    outline: 1px solid $gold;
+    outline-offset: 4px;
+  }
+}
+
+// Tablet
+
+@media (max-width: 1024px) {
+  .portfolio {
+    padding: 36px 0 40px;
+  }
+
+  .container {
+    padding: 0 4%;
+  }
+
+  .heading {
+    gap: 24px;
+  }
+
+  .title {
+    font-size: 46px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .track {
+    gap: 10px;
+  }
+
+  .imageWrapper {
+    aspect-ratio: 1.2;
+  }
+}
+
+// Mobile
+
+@media (max-width: 767px) {
+  .portfolio {
+    padding: 30px 0 24px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin-bottom: 24px;
+  }
+
+  .title {
+    font-size: clamp(42px, 11vw, 54px);
+  }
+
+  .description {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .link {
+    display: none;
+  }
+
+  .track {
+    display: flex;
+    gap: 0;
+
+    transform: translateX(var(--slide-offset, 0%));
+    transition: transform 0.45s ease;
+  }
+
+  .imageWrapper {
+    flex: 0 0 100%;
+    min-width: 0;
+
+    aspect-ratio: 1.7;
+  }
+
+  .arrow {
+    display: flex;
+  }
+
+  .pagination {
+    display: flex;
+  }
+}
+
+// Small mobile
+
+@media (max-width: 375px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .arrow {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+// Reduced motion
+
+@media (prefers-reduced-motion: reduce) {
+  .track,
+  .image,
+  .arrow,
+  .link,
+  .link svg,
+  .dot::before {
+    transition: none;
+  }
+}

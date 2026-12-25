@@ -1,0 +1,205 @@
+{
+    "Navigation": {
+      "home": "Home",
+      "portfolio": "Portfolio",
+      "services": "Services",
+      "about": "About us",
+      "contacts": "Contacts",
+      "booking": "Book a date"
+    },
+    "Hero": {
+      "subtitle": "Wedding planning & photography",
+      "title": "Beyond the moment",
+      "description": "We create unforgettable weddings and timeless memories.",
+      "primaryAction": "Explore packages",
+      "secondaryAction": "View portfolio"
+    },
+    "Common": {
+      "next": "Continue",
+      "back": "Back",
+      "close": "Close",
+      "loading": "Loading...",
+      "error": "Something went wrong"
+    },
+    "Portfolio": {
+      "pageTitle": "Wedding stories",
+      "empty": "New wedding stories will appear here soon.",
+      "title": "Portfolio",
+      "description": "Real weddings, real emotions.",
+      "descriptionSecond": "A selection of our favorite stories.",
+      "viewAll": "View full portfolio",
+      "previousImage": "Previous image",
+      "nextImage": "Next image",
+      "goToImage": "Go to image",
+      "imageAlt": [
+        "Wedding dinner overlooking the sea",
+        "Romantic portrait of a bride and groom",
+        "Evening wedding at a Mediterranean villa",
+        "Bride walking up a stone staircase"
+      ]
+    },
+
+    "Packages": {
+      "subtitle": "Our packages",
+      "title": "Choose the perfect experience",
+      "description": "Photography, planning and support — in the format that fits your day.",
+      "popular": "Popular",
+      "from": "from",
+      "selectPackage": "Select package",
+      "items": {
+        "justLove": {
+          "title": "Just Love",
+          "description": "Natural and intimate wedding photography capturing your ceremony, portraits and most meaningful moments."
+        },
+        "loveStory": {
+          "title": "Love Story",
+          "description": "A beautiful photo story covering part of your preparations, wedding ceremony, couple portraits and celebration."
+        },
+        "dreamWedding": {
+          "title": "Dream Wedding",
+          "description": "Extended photographic coverage of your wedding day, from preparations and ceremony to portraits and celebrations."
+        }
+      }
+    },
+
+"About": {
+  "title": "About us",
+  "description": "We're a couple in life and in work. I'm a wedding photographer and organizer, and my girlfriend is my co-planner, taking care of every detail so your day feels effortless, meaningful and truly yours.",
+  "imageAlt": "The couple behind Wedding Stories",
+  "features": {
+    "photography": "Photography",
+    "planning": "Planning",
+    "coordination": "Coordination",
+    "personalApproach": "Personal approach"
+  }
+},
+
+
+"Booking": {
+  "title": "Let's create your story",
+  "description": "Every love story is unique. Let's make yours unforgettable.",
+
+"wizard": {
+  "titles": [
+    "Choose your experience",
+    "Your photoshoot",
+    "Date & location",
+    "Tell us your vision",
+    "Let's get to know you",
+    "Let's get in touch"
+  ],
+  "descriptions": [
+    "Select the package that feels right for you.",
+    "Tell us what kind of photoshoot you are planning.",
+    "Where and when will your story take place?",
+    "Share your ideas, inspiration and wishes.",
+    "Leave your contact details.",
+    "Choose a convenient time and an alternative contact method."
+  ],
+  "progress": "Booking progress",
+  "helpChoose": "Help me choose",
+  "choose": "Please select",
+  "photographyType": "Photography type",
+  "duration": "Duration",
+  "formats": {
+    "wedding": "Wedding photography",
+    "loveStory": "Love Story",
+    "engagement": "Engagement",
+    "afterWedding": "After Wedding",
+    "other": "Other"
+  },
+  "durations": {
+    "2": "Up to 2 hours",
+    "4": "2–4 hours",
+    "8": "4–8 hours",
+    "full": "Full day",
+    "unsure": "Not sure yet"
+  },
+  "weddingDate": "Photoshoot date",
+  "city": "City",
+  "location": "Location",
+  "wishes": "Your wishes",
+  "wishesPlaceholder": "Tell us about your dream photoshoot...",
+  "optional": "Optional",
+  "name": "Your name",
+  "contactMethod": "Preferred contact method",
+  "contactValue": "Contact details",
+  "methods": {
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "phone": "Phone",
+    "email": "Email"
+  },
+  "preferredDate": "Preferred date",
+  "preferredTime": "Preferred time",
+  "timezone": "City / Time zone",
+  "alternativeMethod": "Alternative contact method",
+  "alternativeContact": "Alternative contact details",
+  "none": "None",
+  "review": "Review inquiry",
+  "reviewTitle": "Your inquiry",
+  "reviewNotice": "Please check your details before submitting your inquiry.",
+  "consent": "I agree to the processing of my personal data for the purpose of responding to this inquiry.",
+  "submit": "Send inquiry",
+  "sending": "Sending...",
+  "sendError": "Something went wrong. Please try again.",
+  "successTitle": "Your story begins here",
+  "successDescription": "Thank you for your inquiry! We will contact you at your preferred time.",
+  "returnHome": "Back to home"
+}
+
+},
+"Footer": {
+  "tagline": "Wedding planning & photography",
+  "navigationLabel": "Footer navigation",
+  "rights": "All rights reserved."
+},
+
+"PackagePage": {
+  "back": "All packages",
+  "about": "About the experience",
+  "included": "What's included",
+  "hours": "Hours of photography",
+  "photographers": "Photographers",
+  "photos": "Edited photographs",
+  "meetings": "Three preparation meetings",
+  "preparation": "Preparing for your wedding",
+  "meetingDuration": "1 hour",
+  "preparationIncluded": "All three meetings are included in the package price and do not count towards photography time.",
+  "meetingSteps": [
+    {
+      "title": "Getting to know each other",
+      "description": "Discussing your wishes, wedding style and initial details."
+    },
+    {
+      "title": "Planning and confirmation",
+      "description": "Collecting information, confirming the schedule, conditions and payment."
+    },
+    {
+      "title": "Final meeting",
+      "description": "Reviewing all important details before the wedding."
+    }
+  ],
+  "extraTime": "Additional photography time",
+  "halfHour": "30 minutes",
+  "oneHour": "1 hour",
+  "taxIncluded": "VAT 21% included",
+  "availability": "The second photographer is subject to confirmed availability.",
+  "extraExpenses": "Studio rental, paid locations, transport outside the agreed area, special equipment, prints and albums are charged separately.",
+  "delivery": "Delivery times",
+  "deliveryDescription": "Preview selection within 10–15 days. Full gallery within 4–8 weeks.",
+  "select": "Select package",
+  "bookingTitle": "Let's create your story"
+},
+
+"PriceList": {
+  "title": "Wedding price list",
+  "description": "All packages, prices and photography terms in one document.",
+  "open": "Open PDF"
+}
+
+
+
+
+
+  }

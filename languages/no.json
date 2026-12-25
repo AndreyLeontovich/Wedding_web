@@ -1,0 +1,198 @@
+{
+    "Navigation": {
+      "home": "Hjem",
+      "portfolio": "Portefølje",
+      "services": "Tjenester",
+      "about": "Om oss",
+      "contacts": "Kontakt",
+      "booking": "Bestill en dato"
+    },
+    "Hero": {
+      "subtitle": "Bryllupsplanlegging og fotografering",
+      "title": "Mer enn et øyeblikk",
+      "description": "Vi skaper uforglemmelige bryllup og tidløse minner.",
+      "primaryAction": "Utforsk pakkene",
+      "secondaryAction": "Se porteføljen"
+    },
+    "Common": {
+      "next": "Fortsett",
+      "back": "Tilbake",
+      "close": "Lukk",
+      "loading": "Laster...",
+      "error": "Noe gikk galt"
+    },
+    "Portfolio": {
+      "title": "Portefølje",
+      "description": "Ekte bryllup, ekte følelser.",
+      "descriptionSecond": "Et utvalg av våre favoritthistorier.",
+      "viewAll": "Se hele porteføljen",
+      "previousImage": "Forrige bilde",
+      "nextImage": "Neste bilde",
+      "goToImage": "Gå til bilde",
+      "imageAlt": [
+        "Bryllupsmiddag med utsikt over havet",
+        "Romantisk portrett av brudeparet",
+        "Kveldsbryllup i en middelhavsvilla",
+        "Brud på vei opp en steintrapp"
+      ],
+
+      "pageTitle": "Bryllupshistorier",
+      "empty": "Nye bryllupshistorier kommer snart."
+    },
+    "Packages": {
+      "subtitle": "Våre pakker",
+      "title": "Velg den perfekte opplevelsen",
+      "description": "Fotografering, planlegging og støtte – tilpasset deres store dag.",
+      "popular": "Populær",
+      "from": "fra",
+      "selectPackage": "Velg pakke",
+      "items": {
+        "justLove": {
+          "title": "Just Love",
+          "description": "En vakker og enkel løsning for en intim feiring.",
+          "price": "€600"
+        },
+        "loveStory": {
+          "title": "Love Story",
+          "description": "Den perfekte balansen mellom fotografering og hjelp med bryllupsplanlegging.",
+          "price": "€1,200"
+        },
+        "dreamWedding": {
+          "title": "Dream Wedding",
+          "description": "En komplett opplevelse – fra idé og planlegging til en fullstendig bildehistorie.",
+          "price": "€2,500"
+        }
+      }
+    },
+    "About": {
+      "title": "Om oss",
+      "description": "Vi er et par både i livet og i jobben. Jeg er bryllupsfotograf og arrangør, og kjæresten min hjelper til med planleggingen og tar vare på alle detaljene, slik at dagen deres blir avslappet, meningsfull og helt deres egen.",
+      "imageAlt": "Paret bak Wedding Stories",
+      "features": {
+        "photography": "Fotografering",
+        "planning": "Planlegging",
+        "coordination": "Koordinering",
+        "personalApproach": "Personlig tilnærming"
+      }
+    },
+    "Booking": {
+      "title": "La oss skape deres historie",
+      "description": "Hver kjærlighetshistorie er unik. La oss gjøre deres uforglemmelig.",
+      "wizard": {
+        "titles": [
+          "Velg deres opplevelse",
+          "Deres fotografering",
+          "Dato og sted",
+          "Fortell oss om deres visjon",
+          "La oss bli kjent",
+          "La oss holde kontakten"
+        ],
+        "descriptions": [
+          "Velg pakken som passer best for dere.",
+          "Fortell oss hva slags fotografering dere planlegger.",
+          "Hvor og når skal historien deres finne sted?",
+          "Del deres ideer, inspirasjon og ønsker.",
+          "Legg igjen kontaktinformasjonen deres.",
+          "Velg et passende tidspunkt og en alternativ kontaktmetode."
+        ],
+        "progress": "Fremdrift",
+        "helpChoose": "Hjelp meg å velge",
+        "choose": "Vennligst velg",
+        "photographyType": "Type fotografering",
+        "duration": "Varighet",
+        "formats": {
+          "wedding": "Bryllupsfotografering",
+          "loveStory": "Kjærlighetshistorie",
+          "engagement": "Forlovelsesfotografering",
+          "afterWedding": "Fotografering etter bryllupet",
+          "other": "Annet"
+        },
+        "durations": {
+          "2": "Opptil 2 timer",
+          "4": "2–4 timer",
+          "8": "4–8 timer",
+          "full": "Hele dagen",
+          "unsure": "Ikke bestemt ennå"
+        },
+        "weddingDate": "Dato for fotografering",
+        "city": "By",
+        "location": "Sted",
+        "wishes": "Deres ønsker",
+        "wishesPlaceholder": "Fortell oss om deres drømmefotografering...",
+        "optional": "Valgfritt",
+        "name": "Ditt navn",
+        "contactMethod": "Foretrukket kontaktmetode",
+        "contactValue": "Kontaktinformasjon",
+        "methods": {
+          "whatsapp": "WhatsApp",
+          "telegram": "Telegram",
+          "phone": "Telefon",
+          "email": "E-post"
+        },
+        "preferredDate": "Foretrukket dato",
+        "preferredTime": "Foretrukket tidspunkt",
+        "timezone": "By / Tidssone",
+        "alternativeMethod": "Alternativ kontaktmetode",
+        "alternativeContact": "Alternativ kontaktinformasjon",
+        "none": "Ingen",
+        "review": "Se over forespørselen",
+        "reviewTitle": "Din forespørsel",
+        "reviewNotice": "Vennligst kontroller opplysningene før du sender forespørselen.",
+        "consent": "Jeg samtykker til behandling av mine personopplysninger for å kunne bli kontaktet angående denne forespørselen.",
+        "submit": "Send forespørsel",
+        "sending": "Sender...",
+        "sendError": "Noe gikk galt. Vennligst prøv igjen.",
+        "successTitle": "Deres historie begynner her",
+        "successDescription": "Takk for forespørselen! Vi kontakter dere på ønsket tidspunkt.",
+        "returnHome": "Tilbake til forsiden"
+      }
+    },
+    "Footer": {
+      "tagline": "Bryllupsplanlegging og fotografering",
+      "navigationLabel": "Navigasjon i bunnteksten",
+      "rights": "Alle rettigheter forbeholdt."
+    },
+
+    "PackagePage": {
+      "back": "Alle pakker",
+      "about": "Om opplevelsen",
+      "included": "Dette er inkludert",
+      "hours": "Timer med fotografering",
+      "photographers": "Fotografer",
+      "photos": "Redigerte bilder",
+      "meetings": "Tre forberedende møter",
+      "preparation": "Forberedelser til bryllupet",
+      "meetingDuration": "1 time",
+      "preparationIncluded": "Alle tre møtene er inkludert i pakkeprisen og trekkes ikke fra fotograferingstiden.",
+      "meetingSteps": [
+        {
+          "title": "Bli kjent",
+          "description": "Vi diskuterer ønsker, bryllupsstil og de første detaljene."
+        },
+        {
+          "title": "Planlegging og bekreftelse",
+          "description": "Innsamling av informasjon, bekreftelse av tidsplan, vilkår og betaling."
+        },
+        {
+          "title": "Avsluttende møte",
+          "description": "Gjennomgang av alle viktige detaljer før bryllupet."
+        }
+      ],
+      "extraTime": "Ekstra fotograferingstid",
+      "halfHour": "30 minutter",
+      "oneHour": "1 time",
+      "taxIncluded": "Spansk IVA på 21 % inkludert",
+      "availability": "Den andre fotografen forutsetter bekreftet tilgjengelighet.",
+      "extraExpenses": "Studioleie, betalingspliktige lokasjoner, transport utenfor avtalt område, spesialutstyr, utskrifter og album betales separat.",
+      "delivery": "Leveringstid",
+      "deliveryDescription": "Foreløpig bildeutvalg innen 10–15 dager. Fullstendig galleri innen 4–8 uker.",
+      "select": "Velg pakke",
+      "bookingTitle": "La oss skape deres historie"
+    },
+
+    "PriceList": {
+      "title": "Prisliste for bryllup",
+      "description": "Alle pakker, priser og fotograferingsvilkår i ett dokument.",
+      "open": "Åpne PDF"
+    }
+  }

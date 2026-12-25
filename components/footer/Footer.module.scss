@@ -1,0 +1,356 @@
+
+$gold: #b49a72;
+$white: #ede8df;
+$dark: #151412;
+
+// Footer
+
+.footer {
+  padding: 36px 0 20px;
+
+  background: $dark;
+  color: $white;
+
+  border-top: 1px solid rgba($gold, 0.2);
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+// Main footer
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+
+  padding-bottom: 28px;
+}
+
+// Brand
+
+.brand {
+  flex-shrink: 0;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: $white;
+  font-family: 'Times New Roman', serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.tagline {
+  margin: 8px 0 0;
+
+  color: rgba($white, 0.55);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+// Navigation
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 26px;
+}
+
+.navLink {
+  position: relative;
+
+  color: rgba($white, 0.85);
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+
+    width: 100%;
+    height: 1px;
+
+    background: $gold;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+  }
+
+  &:hover {
+    color: $gold;
+
+    &::after {
+      transform: scaleX(1);
+    }
+  }
+}
+
+// Social media
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+
+  color: $gold;
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+a.socialLink:hover {
+  color: $white;
+  transform: translateY(-3px);
+}
+
+// Languages
+
+.languages {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.languageButton {
+  position: relative;
+
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+
+  color: $white;
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+
+  transition: color 0.25s ease;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+
+    width: 100%;
+    height: 1px;
+
+    background: $gold;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+  }
+
+  &:hover,
+  &.languageActive {
+    color: $gold;
+
+    &::after {
+      transform: scaleX(1);
+    }
+  }
+}
+
+// Bottom footer
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding-top: 20px;
+
+  border-top: 1px solid rgba($white, 0.1);
+}
+
+.copyright {
+  margin: 0;
+
+  color: rgba($white, 0.45);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+}
+
+// Keyboard accessibility
+
+.logo,
+.navLink,
+.socialLink,
+.languageButton {
+  &:focus-visible {
+    outline: 1px solid $gold;
+    outline-offset: 5px;
+  }
+}
+
+// Tablet
+
+@media (max-width: 1200px) {
+  .main {
+    gap: 20px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .navigation {
+    gap: 18px;
+  }
+
+  .socials {
+    gap: 8px;
+  }
+
+  .languages {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 4%;
+  }
+
+  .main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .navigation {
+    justify-content: flex-end;
+  }
+
+  .languages {
+    justify-content: flex-end;
+  }
+}
+
+// Mobile
+
+@media (max-width: 767px) {
+  .footer {
+    padding: 36px 0 24px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+
+    padding-bottom: 28px;
+  }
+
+  .brand {
+    text-align: center;
+  }
+
+  .logo {
+    flex-direction: column;
+    gap: 0;
+
+    font-size: 24px;
+    letter-spacing: 0.18em;
+  }
+
+  .tagline {
+    margin-top: 14px;
+
+    font-size: 12px;
+  }
+
+  .navigation {
+    justify-content: center;
+    gap: 16px 24px;
+
+    max-width: 360px;
+  }
+
+  .navLink {
+    font-size: 14px;
+  }
+
+  .socials {
+    gap: 20px;
+  }
+
+  .socialLink {
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid rgba($gold, 0.3);
+    border-radius: 50%;
+  }
+
+  .languages {
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .languageButton {
+    font-size: 14px;
+  }
+
+  .bottom {
+    padding-top: 24px;
+  }
+
+  .copyright {
+    max-width: 280px;
+    font-size: 11px;
+  }
+}
+
+// Reduced motion
+
+@media (prefers-reduced-motion: reduce) {
+  .navLink,
+  .navLink::after,
+  .socialLink,
+  .languageButton,
+  .languageButton::after {
+    transition: none;
+  }
+}

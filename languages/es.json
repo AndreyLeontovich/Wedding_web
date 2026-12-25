@@ -1,0 +1,211 @@
+{
+    "Navigation": {
+      "home": "Inicio",
+      "portfolio": "Portafolio",
+      "services": "Servicios",
+      "about": "Sobre nosotros",
+      "contacts": "Contacto",
+      "booking": "Reservar fecha"
+    },
+    "Hero": {
+      "subtitle": "Organización de bodas y fotografía",
+      "title": "Más allá del momento",
+      "description": "Creamos bodas inolvidables y recuerdos eternos.",
+      "primaryAction": "Descubrir paquetes",
+      "secondaryAction": "Ver portafolio"
+    },
+    "Common": {
+      "next": "Continuar",
+      "back": "Atrás",
+      "close": "Cerrar",
+      "loading": "Cargando...",
+      "error": "Algo salió mal"
+    },
+    "Portfolio": {
+      "title": "Portafolio",
+      "description": "Bodas reales, emociones reales.",
+      "descriptionSecond": "Una selección de nuestras historias favoritas.",
+      "viewAll": "Ver portafolio completo",
+      "previousImage": "Imagen anterior",
+      "nextImage": "Imagen siguiente",
+      "goToImage": "Ir a la imagen",
+      "imageAlt": [
+        "Cena de boda con vistas al mar",
+        "Retrato romántico de los novios",
+        "Boda nocturna en una villa mediterránea",
+        "Novia subiendo una escalera de piedra"
+      ],
+      "pageTitle": "Historias de boda",
+      "empty": "Pronto aparecerán nuevas historias de boda."
+    },
+
+
+    "Packages": {
+      "subtitle": "Nuestros paquetes",
+      "title": "Elige la experiencia perfecta",
+      "description": "Fotografía, organización y acompañamiento — en el formato ideal para vuestro día.",
+      "popular": "Popular",
+      "from": "desde",
+      "selectPackage": "Elegir paquete",
+      "items": {
+        "justLove": {
+          "title": "Just Love",
+          "description": "Una solución sencilla y elegante para una celebración íntima.",
+          "price": "600 €"
+        },
+        "loveStory": {
+          "title": "Love Story",
+          "description": "El equilibrio ideal entre fotografía y apoyo en la organización de vuestra boda.",
+          "price": "1.200 €"
+        },
+        "dreamWedding": {
+          "title": "Dream Wedding",
+          "description": "Una experiencia integral, desde el concepto y la organización hasta un reportaje fotográfico completo.",
+          "price": "2.500 €"
+        }
+      }
+    },
+
+
+"About": {
+  "title": "Sobre nosotros",
+  "description": "Somos una pareja tanto en la vida como en el trabajo. Soy fotógrafo y organizador de bodas, y mi pareja me ayuda con la planificación, cuidando cada detalle para que vuestro día sea natural, emotivo y verdaderamente vuestro.",
+  "imageAlt": "La pareja detrás de Wedding Stories",
+  "features": {
+    "photography": "Fotografía",
+    "planning": "Organización",
+    "coordination": "Coordinación",
+    "personalApproach": "Trato personalizado"
+  }
+},
+
+
+
+"Booking": {
+  "title": "Creemos vuestra historia",
+  "description": "Cada historia de amor es única. Hagamos que la vuestra sea inolvidable.",
+  
+"wizard": {
+  "titles": [
+    "Elige tu experiencia",
+    "Tu sesión fotográfica",
+    "Fecha y lugar",
+    "Cuéntanos tus ideas",
+    "Vamos a conocernos",
+    "¿Cuándo podemos hablar?"
+  ],
+  "descriptions": [
+    "Selecciona el paquete que mejor se adapte a ti.",
+    "Cuéntanos qué tipo de sesión estás planeando.",
+    "¿Dónde y cuándo tendrá lugar vuestra sesión?",
+    "Comparte tus ideas, inspiración y deseos.",
+    "Déjanos tus datos de contacto.",
+    "Elige un horario y un método de contacto alternativo."
+  ],
+  "progress": "Progreso de la reserva",
+  "helpChoose": "Ayúdame a elegir",
+  "choose": "Selecciona una opción",
+  "photographyType": "Tipo de fotografía",
+  "duration": "Duración",
+  "formats": {
+    "wedding": "Fotografía de boda",
+    "loveStory": "Love Story",
+    "engagement": "Sesión preboda",
+    "afterWedding": "Sesión postboda",
+    "other": "Otro formato"
+  },
+  "durations": {
+    "2": "Hasta 2 horas",
+    "4": "2–4 horas",
+    "8": "4–8 horas",
+    "full": "Día completo",
+    "unsure": "Aún no lo sabemos"
+  },
+  "weddingDate": "Fecha de la sesión",
+  "city": "Ciudad",
+  "location": "Lugar",
+  "wishes": "Tus ideas y deseos",
+  "wishesPlaceholder": "Cuéntanos cómo imaginas tu sesión fotográfica...",
+  "optional": "Opcional",
+  "name": "Tu nombre",
+  "contactMethod": "Método de contacto preferido",
+  "contactValue": "Datos de contacto",
+  "methods": {
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "phone": "Teléfono",
+    "email": "Correo electrónico"
+  },
+  "preferredDate": "Fecha preferida",
+  "preferredTime": "Hora preferida",
+  "timezone": "Ciudad / Zona horaria",
+  "alternativeMethod": "Método de contacto alternativo",
+  "alternativeContact": "Datos de contacto alternativos",
+  "none": "Ninguno",
+  "review": "Revisar solicitud",
+  "reviewTitle": "Tu solicitud",
+  "reviewNotice": "Por favor, revisa tus datos antes de enviar la solicitud.",
+  "consent": "Acepto el tratamiento de mis datos personales para responder a esta solicitud.",
+  "submit": "Enviar solicitud",
+  "sending": "Enviando...",
+  "sendError": "No se pudo enviar la solicitud. Por favor, inténtalo de nuevo.",
+  "successTitle": "Tu historia comienza aquí",
+  "successDescription": "¡Gracias por tu solicitud! Nos pondremos en contacto contigo en el horario que prefieras.",
+  "returnHome": "Volver al inicio"
+}
+
+},
+"Footer": {
+  "tagline": "Organización de bodas y fotografía",
+  "navigationLabel": "Navegación del pie de página",
+  "rights": "Todos los derechos reservados."
+},
+
+"PackagePage": {
+  "back": "Todos los paquetes",
+  "about": "Sobre la experiencia",
+  "included": "Qué incluye el paquete",
+  "hours": "Horas de fotografía",
+  "photographers": "Fotógrafos",
+  "photos": "Fotografías editadas",
+  "meetings": "Tres reuniones de preparación",
+  "preparation": "Preparación de vuestra boda",
+  "meetingDuration": "1 hora",
+  "preparationIncluded": "Las tres reuniones están incluidas en el precio del paquete y no se descuentan de las horas de fotografía.",
+  "meetingSteps": [
+    {
+      "title": "Primera toma de contacto",
+      "description": "Conversamos sobre vuestros deseos, el estilo de la boda y los primeros detalles."
+    },
+    {
+      "title": "Planificación y confirmación",
+      "description": "Recopilación de información, confirmación de horarios, condiciones y pago."
+    },
+    {
+      "title": "Reunión final",
+      "description": "Revisión de todos los detalles importantes antes de la boda."
+    }
+  ],
+  "extraTime": "Tiempo adicional de fotografía",
+  "halfHour": "30 minutos",
+  "oneHour": "1 hora",
+  "taxIncluded": "IVA del 21% incluido",
+  "availability": "El segundo fotógrafo está sujeto a disponibilidad confirmada.",
+  "extraExpenses": "El alquiler de estudio, las localizaciones de pago, el transporte fuera de la zona acordada, el equipo especial, las impresiones y los álbumes se abonan por separado.",
+  "delivery": "Plazos de entrega",
+  "deliveryDescription": "Selección preliminar en 10–15 días. Galería completa en 4–8 semanas.",
+  "select": "Seleccionar paquete",
+  "bookingTitle": "Creemos vuestra historia"
+},
+
+"PriceList": {
+  "title": "Tarifas de boda",
+  "description": "Todos los paquetes, precios y condiciones de fotografía en un solo documento.",
+  "open": "Abrir PDF"
+}
+
+
+
+
+
+  }

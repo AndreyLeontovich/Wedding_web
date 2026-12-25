@@ -1,0 +1,522 @@
+$gold: #b49a72;
+$white: #ede8df;
+$dark: #151412;
+$border: rgba($gold, 0.25);
+
+.page {
+  min-height: 100vh;
+  padding-top: 88px;
+  background: $dark;
+  color: $white;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  padding: 0 5%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+// Hero
+
+.hero {
+  position: relative;
+
+  min-height: 580px;
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+.heroImage {
+  object-fit: cover;
+  object-position: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba($dark, 0.98) 0%,
+    rgba($dark, 0.8) 25%,
+    rgba($dark, 0.4) 55%,
+    rgba($dark, 0.05) 100%
+  );
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+
+  max-width: 580px;
+  padding: 40px 0;
+}
+
+.backLink {
+  display: inline-flex;
+
+  color: $gold;
+  font-size: 13px;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+
+  &:hover {
+    color: $white;
+  }
+}
+
+.heroTitle {
+  margin: 24px 0 16px;
+
+  font-family: 'Times New Roman', serif;
+  font-size: clamp(56px, 7vw, 100px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+.subtitle {
+  max-width: 480px;
+  margin-bottom: 24px;
+
+  font-family: 'Times New Roman', serif;
+  font-size: clamp(20px, 2vw, 28px);
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.price {
+  color: $gold;
+
+  font-family: 'Times New Roman', serif;
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.tax {
+  display: block;
+
+  margin-top: 4px;
+  margin-bottom: 26px;
+
+  color: rgba($white, 0.55);
+  font-size: 12px;
+}
+
+// Button
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 52px;
+  width: fit-content;
+
+  padding: 12px 30px;
+
+  border: 1px solid $gold;
+  background: $gold;
+
+  color: $dark;
+  text-decoration: none;
+  text-align: center;
+  font-size: 15px;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+
+  &:hover {
+    background: transparent;
+    color: $gold;
+  }
+
+  &:focus-visible {
+    outline: 1px solid $gold;
+    outline-offset: 4px;
+  }
+}
+
+// Sections
+
+.section {
+  padding: 52px 0;
+
+  border-top: 1px solid $border;
+}
+
+.sectionTitle {
+  margin: 0 0 28px;
+
+  font-family: 'Times New Roman', serif;
+  font-size: clamp(34px, 4vw, 56px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.smallTitle {
+  margin: 0 0 14px;
+
+  font-family: 'Times New Roman', serif;
+  font-size: 26px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.description {
+  max-width: 760px;
+
+  margin: 0 0 16px;
+
+  color: rgba($white, 0.8);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.note {
+  margin: 14px 0;
+
+  color: rgba($white, 0.6);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+// About
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 48px;
+}
+
+.aboutImage {
+  position: relative;
+
+  aspect-ratio: 1.4;
+  overflow: hidden;
+
+  background: #201e1a;
+}
+
+.image {
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.aboutContent {
+  min-width: 0;
+}
+
+.features {
+  display: grid;
+  gap: 16px;
+
+  margin: 24px 0;
+  padding: 0;
+
+  list-style: none;
+
+  li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+
+    color: rgba($white, 0.9);
+    font-size: 15px;
+    line-height: 1.5;
+
+    span {
+      color: $gold;
+    }
+  }
+}
+
+// Preparation meetings
+
+.meetingsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  
+    margin-top: 30px;
+  }
+  
+  .meeting {
+    display: flex;
+  
+    min-width: 0;
+  
+    border: 1px solid $border;
+    background: #1b1916;
+  
+    transition: border-color 0.3s ease;
+  
+    &:hover {
+      border-color: $gold;
+    }
+  }
+  
+  .meetingContent {
+    width: 100%;
+    padding: 28px;
+  
+    box-sizing: border-box;
+  }
+  
+  .duration {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  
+    margin-bottom: 20px;
+  
+    color: $gold;
+    font-size: 13px;
+  }
+  
+  .meetingContent .smallTitle {
+    margin-bottom: 16px;
+    font-size: 28px;
+  }
+  
+  .meetingContent .description {
+    margin-bottom: 0;
+  
+    color: rgba($white, 0.7);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  
+  // Tablet
+  
+  @media (max-width: 1024px) {
+    .meetingsGrid {
+      gap: 12px;
+    }
+  
+    .meetingContent {
+      padding: 20px;
+    }
+  
+    .meetingContent .smallTitle {
+      font-size: 24px;
+    }
+  }
+  
+  // Mobile
+  
+  @media (max-width: 767px) {
+    .meetingsGrid {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+  
+    .meetingContent {
+      padding: 22px;
+    }
+  
+    .duration {
+      margin-bottom: 12px;
+    }
+  }
+
+// Additional time
+
+.priceTable {
+  max-width: 720px;
+
+  border-top: 1px solid $border;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 22px 0;
+
+  border-bottom: 1px solid $border;
+
+  font-size: 16px;
+
+  strong {
+    color: $gold;
+
+    font-family: 'Times New Roman', serif;
+    font-size: 26px;
+    font-weight: 400;
+  }
+}
+
+// Gallery
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.galleryItem {
+  position: relative;
+
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+
+  background: #201e1a;
+}
+
+@media (hover: hover) {
+  .galleryItem:hover,
+  .meetingImage:hover {
+    .image {
+      transform: scale(1.05);
+    }
+  }
+}
+
+// Booking
+
+.booking {
+  padding: 70px 0;
+
+  border-top: 1px solid $border;
+
+  background: #1b1916;
+}
+
+.bookingContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+
+  text-align: center;
+
+  .sectionTitle {
+    margin: 0;
+  }
+}
+
+// Tablet
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 520px;
+  }
+
+  .aboutGrid {
+    gap: 28px;
+  }
+
+  .meetingsGrid {
+    gap: 12px;
+  }
+
+  .meetingContent {
+    padding: 18px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+// Mobile
+
+@media (max-width: 767px) {
+  .page {
+    padding-top: 72px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .hero {
+    min-height: 620px;
+    align-items: flex-end;
+  }
+
+  .heroImage {
+    object-position: 70% center;
+  }
+
+  .heroOverlay {
+    background: linear-gradient(
+      0deg,
+      $dark 0%,
+      rgba($dark, 0.85) 25%,
+      rgba($dark, 0.2) 65%,
+      transparent 100%
+    );
+  }
+
+  .heroContent {
+    max-width: 100%;
+    padding: 40px 0;
+  }
+
+  .heroTitle {
+    font-size: clamp(48px, 13vw, 72px);
+  }
+
+  .section {
+    padding: 36px 0;
+  }
+
+  .sectionTitle {
+    margin-bottom: 20px;
+  }
+
+  .aboutGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .aboutImage {
+    aspect-ratio: 4 / 3;
+  }
+
+  .meetingsGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .meetingImage {
+    aspect-ratio: 1.8;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .booking {
+    padding: 48px 0;
+  }
+
+  .button {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image,
+  .button,
+  .backLink {
+    transition: none;
+  }
+}

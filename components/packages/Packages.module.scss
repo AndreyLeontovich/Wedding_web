@@ -1,0 +1,452 @@
+
+$gold: #b49a72;
+$white: #ede8df;
+$dark: #151412;
+
+// Packages section
+
+.packages {
+  padding: 32px 0 64px;
+
+  background: $dark;
+  color: $white;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+// Section heading
+
+.heading {
+  max-width: 850px;
+
+  margin: 0 auto 42px;
+
+  text-align: center;
+}
+
+.subtitle {
+  margin: 0 0 14px;
+
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0 0 14px;
+
+  font-family: 'Times New Roman', serif;
+  font-size: clamp(42px, 4vw, 64px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.description {
+  margin: 0;
+
+  color: rgba($white, 0.85);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+// Cards grid
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+// Package card
+
+.card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  min-width: 0;
+  min-height: 420px;
+
+  background: $dark;
+  border: 1px solid rgba($white, 0.2);
+  border-radius: 2px;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+
+  &:hover {
+    border-color: $gold;
+  }
+}
+
+// Background image
+
+.imageWrapper {
+  position: absolute;
+  inset: 0;
+
+  overflow: hidden;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+      180deg,
+      rgba(21, 20, 18, 0.05) 0%,
+      rgba(21, 20, 18, 0.15) 20%,
+      rgba(21, 20, 18, 0.65) 43%,
+      rgba(21, 20, 18, 0.96) 72%,
+      $dark 100%
+    );
+
+    pointer-events: none;
+  }
+}
+
+.image {
+  object-fit: cover;
+  object-position: center top;
+
+  filter: brightness(0.9) saturate(0.8);
+
+  transition: transform 0.7s ease;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    .image {
+      transform: scale(1.05);
+    }
+  }
+}
+
+// Popular package
+
+.cardPopular {
+  border-color: $gold;
+
+  .button {
+    background: $gold;
+    color: $dark;
+
+    svg {
+      color: $dark;
+    }
+
+    &:hover {
+      background: #cbb28c;
+      border-color: #cbb28c;
+    }
+  }
+}
+
+.popular {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 3;
+
+  padding: 5px 18px;
+
+  background: $gold;
+  color: $dark;
+
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+
+  transform: translate(-50%, -40%);
+}
+
+// Card content
+
+.content {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: flex-end;
+
+  padding: 170px 30px 26px;
+}
+
+.cardTitle {
+  margin: 0 0 14px;
+
+  font-family: 'Times New Roman', serif;
+  font-size: clamp(30px, 2.8vw, 42px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.cardDescription {
+  min-height: 72px;
+  margin: 0 0 18px;
+
+  color: rgba($white, 0.85);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+// Price
+
+.price {
+  position: relative;
+
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  margin-bottom: 18px;
+  padding-top: 12px;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 36px;
+    height: 1px;
+
+    background: $gold;
+  }
+}
+
+.priceFrom {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.priceValue {
+  font-family: 'Times New Roman', serif;
+  font-size: 32px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1;
+}
+
+// Select package button
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 16px;
+
+  border: 1px solid $gold;
+  background: transparent;
+
+  color: $white;
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+
+  svg {
+    flex-shrink: 0;
+    color: $gold;
+
+    transition:
+      transform 0.3s ease,
+      color 0.3s ease;
+  }
+
+  &:hover {
+    background: $gold;
+    color: $dark;
+
+    svg {
+      color: $dark;
+      transform: translateX(4px);
+    }
+  }
+
+  &:focus-visible {
+    outline: 1px solid $gold;
+    outline-offset: 4px;
+  }
+}
+
+// Tablet
+
+@media (max-width: 1024px) {
+  .packages {
+    padding: 32px 0 48px;
+  }
+
+  .container {
+    padding: 0 4%;
+  }
+
+  .grid {
+    gap: 14px;
+  }
+
+  .card {
+    min-height: 390px;
+  }
+
+  .content {
+    padding: 150px 20px 22px;
+  }
+
+  .cardTitle {
+    font-size: 32px;
+  }
+
+  .cardDescription {
+    min-height: 84px;
+    font-size: 14px;
+  }
+
+  .priceValue {
+    font-size: 28px;
+  }
+
+  .button {
+    gap: 10px;
+    font-size: 14px;
+  }
+}
+
+// Mobile
+
+@media (max-width: 767px) {
+  .packages {
+    padding: 28px 0 40px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .heading {
+    max-width: 480px;
+    margin-bottom: 32px;
+  }
+
+  .subtitle {
+    margin-bottom: 12px;
+
+    font-size: 11px;
+    letter-spacing: 0.25em;
+  }
+
+  .title {
+    margin-bottom: 16px;
+
+    font-size: clamp(36px, 9vw, 48px);
+    line-height: 1.05;
+  }
+
+  .description {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .card {
+    min-height: 360px;
+  }
+
+  .content {
+    padding: 145px 26px 22px;
+  }
+
+  .cardTitle {
+    margin-bottom: 10px;
+
+    font-size: 36px;
+  }
+
+  .cardDescription {
+    min-height: 0;
+    margin-bottom: 16px;
+
+    font-size: 15px;
+  }
+
+  .price {
+    margin-bottom: 16px;
+    padding-top: 10px;
+  }
+
+  .priceValue {
+    font-size: 30px;
+  }
+
+  .button {
+    min-height: 46px;
+
+    font-size: 15px;
+  }
+}
+
+// Small mobile
+
+@media (max-width: 375px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .content {
+    padding: 135px 20px 20px;
+  }
+
+  .cardTitle {
+    font-size: 32px;
+  }
+
+  .cardDescription {
+    font-size: 14px;
+  }
+}
+
+// Reduced motion
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .image,
+  .button,
+  .button svg {
+    transition: none;
+  }
+}
