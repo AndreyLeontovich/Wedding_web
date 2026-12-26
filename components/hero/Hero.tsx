@@ -2,6 +2,7 @@
 
 import { useLang } from '../../store/langSettingsContext';
 import styles from './Hero.module.scss';
+import { socials } from '../../data/socials';
 
 export default function Hero() {
   const { t } = useLang();
@@ -44,6 +45,46 @@ export default function Hero() {
               />
             </svg>
           </a>
+
+          {/* Social media & contacts */}
+
+          <div className={styles.socials}>
+            {socials
+              .filter(({ href }) => Boolean(href))
+              .map(({ name, href, icon }) => (
+                <a
+                  key={name}
+                  href={href}
+                  className={styles.socialLink}
+                  target={
+                    href.startsWith('https://')
+                      ? '_blank'
+                      : undefined
+                  }
+                  rel={
+                    href.startsWith('https://')
+                      ? 'noopener noreferrer'
+                      : undefined
+                  }
+                  aria-label={name}
+                  title={name}
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.3"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    {icon}
+                  </svg>
+                </a>
+              ))}
+          </div>
 
         </div>
       </div>

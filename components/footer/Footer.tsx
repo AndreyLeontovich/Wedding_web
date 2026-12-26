@@ -3,6 +3,7 @@ import Link from 'next/link';
 
 import styles from './Footer.module.scss';
 import { useLang } from '../../store/langSettingsContext';
+import { socials } from '../../data/socials';
 
 const navigation = [
   { key: 'home', href: '#home' },
@@ -13,48 +14,7 @@ const navigation = [
 
 const languages = ['en', 'ru', 'es', 'no'] as const;
 
-const socials = [
-  {
-    name: 'Instagram',
-    href: '',
-    icon: (
-      <>
-        <rect
-          x="3"
-          y="3"
-          width="18"
-          height="18"
-          rx="5"
-        />
-        <circle cx="12" cy="12" r="4" />
-        <circle
-          cx="17.5"
-          cy="6.5"
-          r="1"
-          fill="currentColor"
-          stroke="none"
-        />
-      </>
-    ),
-  },
-  {
-    name: 'Facebook',
-    href: '',
-    icon: (
-      <path d="M14 21V13H17L18 9H14V6C14 4 16 4 18 4V1H15C11 1 10 4 10 7V9H7V13H10V21" />
-    ),
-  },
-  {
-    name: 'WhatsApp',
-    href: '',
-    icon: (
-      <>
-        <path d="M20.5 3.5A11 11 0 0 0 3 16L1.5 22L7.5 20.5A11 11 0 0 0 20.5 3.5Z" />
-        <path d="M8 6.5L6.5 8C6 12 12 18 16 17.5L18 15.5L14.5 13.5L13 15C10.5 14 9 12.5 8 10L9.5 8.5Z" />
-      </>
-    ),
-  },
-];
+
 
 export default function Footer() {
   const {
@@ -101,49 +61,45 @@ export default function Footer() {
             ))}
           </nav>
 
-          {/* Social media */}
+          {/* Social media & contacts */}
 
-          <div className={styles.socials}>
-            {socials.map(({ name, href, icon }) => {
-              const socialIcon = (
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.3"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  {icon}
-                </svg>
-              );
-
-              return href ? (
-                <a
-                  key={name}
-                  href={href}
-                  className={styles.socialLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={name}
-                >
-                  {socialIcon}
-                </a>
-              ) : (
-                <span
-                  key={name}
-                  className={styles.socialLink}
-                  role="img"
-                  aria-label={name}
-                >
-                  {socialIcon}
-                </span>
-              );
-            })}
-          </div>
+<div className={styles.socials}>
+  {socials
+    .filter(({ href }) => Boolean(href))
+    .map(({ name, href, icon }) => (
+      <a
+        key={name}
+        href={href}
+        className={styles.socialLink}
+        target={
+          href.startsWith('https://')
+            ? '_blank'
+            : undefined
+        }
+        rel={
+          href.startsWith('https://')
+            ? 'noopener noreferrer'
+            : undefined
+        }
+        aria-label={name}
+        title={name}
+      >
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.3"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          {icon}
+        </svg>
+      </a>
+    ))}
+</div>
 
           {/* Languages */}
 

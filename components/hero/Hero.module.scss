@@ -253,3 +253,90 @@ $dark: #151412;
     transition: none;
   }
 }
+
+
+/* Social media & contacts */
+
+.socials {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+
+  width: 100%;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .socials {
+    gap: 14px;
+    margin-top: 24px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .socials {
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 375px) {
+  .socials {
+    gap: 10px;
+    margin-top: 18px;
+  }
+}
+
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  border: 1px solid rgba($gold, 0.45);
+  border-radius: 50%;
+
+  background: transparent;
+  color: $gold;
+
+  text-decoration: none;
+
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+
+  svg {
+    flex-shrink: 0;
+  }
+
+  &:hover {
+    background-color: $gold;
+    border-color: $gold;
+    color: $dark;
+
+    transform: translateY(-3px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  &:focus-visible {
+    outline: 1px solid $gold;
+    outline-offset: 4px;
+  }
+}

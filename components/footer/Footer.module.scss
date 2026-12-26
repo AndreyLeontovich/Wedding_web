@@ -108,33 +108,46 @@ $dark: #151412;
   }
 }
 
-// Social media
+// Social media & contacts
 
 .socials {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
   gap: 16px;
 }
 
 .socialLink {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
 
   width: 36px;
   height: 36px;
+  flex-shrink: 0;
 
   color: $gold;
   text-decoration: none;
 
   transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
     color 0.25s ease,
     transform 0.25s ease;
-}
 
-a.socialLink:hover {
-  color: $white;
-  transform: translateY(-3px);
+  svg {
+    flex-shrink: 0;
+  }
+
+  &:hover {
+    color: $white;
+    transform: translateY(-3px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
 }
 
 // Languages
@@ -313,15 +326,24 @@ a.socialLink:hover {
   }
 
   .socials {
-    gap: 20px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
   }
 
   .socialLink {
-    width: 40px;
-    height: 40px;
-
+    width: 44px;
+    height: 44px;
+  
     border: 1px solid rgba($gold, 0.3);
     border-radius: 50%;
+  
+    &:hover {
+      background-color: $gold;
+      border-color: $gold;
+      color: $dark;
+    }
   }
 
   .languages {
