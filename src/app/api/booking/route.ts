@@ -1,8 +1,40 @@
 export async function POST(request: Request) {
-    try {
-      const { booking, language, consent } = await request.json();
-  
-      const token = process.env.TELEGRAM_BOT_TOKEN;
+  try {
+    const payload = await request.json().catch(() => null);
+
+    // Validate request structure
+
+    if (
+      !payload ||
+      typeof payload !== 'object' ||
+      Array.isArray(payload)
+    ) {
+      return Response.json(
+        { success: false },
+        { status: 400 }
+      );
+    }
+
+    const {
+      booking,
+      language,
+      consent,
+      contactWebsite,
+    } = payload;
+
+    // Honeypot anti-spam protection
+
+    if (
+      typeof contactWebsite !== 'string' ||
+      contactWebsite !== ''
+    ) {
+      return Response.json(
+        { success: false },
+        { status: 400 }
+      );
+    }
+
+    const token = process.env.TELEGRAM_BOT_TOKEN;
       const chatId = process.env.TELEGRAM_CHAT_ID;
   
       if (!token || !chatId) {
@@ -12,7 +44,12 @@ export async function POST(request: Request) {
         );
       }
   
-      if (!booking || typeof booking !== 'object' || consent !== true) {
+      if (
+        !booking ||
+        typeof booking !== 'object' ||
+        Array.isArray(booking) ||
+        consent !== true
+      ) {
         return Response.json(
           { success: false },
           { status: 400 }
@@ -84,7 +121,12 @@ export async function POST(request: Request) {
   Метод: ${show('alternativeMethod')}
   Контакт: ${show('alternativeContact')}
   
-  🌐 Язык: ${['en', 'ru', 'es'].includes(language) ? language : 'Не указан'}
+  🌐 Язык: ${
+    typeof language === 'string' &&
+    ['en', 'ru', 'es', 'no'].includes(language)
+      ? language.toUpperCase()
+      : 'Не указан'
+  }
   `;
   
       if (message.length > 4096) {

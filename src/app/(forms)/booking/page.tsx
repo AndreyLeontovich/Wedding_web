@@ -1,6 +1,11 @@
 
 'use client';
-import { useState, Suspense, type FormEvent } from 'react';
+import {
+  useState,
+  useRef,
+  Suspense,
+  type FormEvent,
+} from 'react';
 import { packages } from '@root/data/packages';
 import { useSearchParams } from 'next/navigation';
 import Image from 'next/image';
@@ -42,6 +47,9 @@ function BookingForm() {
   const [isSending, setIsSending] = useState(false);
   const [isSent, setIsSent] = useState(false);
   const [error, setError] = useState('');
+  const [contactWebsite, setContactWebsite] = useState('');
+
+const submittingRef = useRef(false);
 
   const w = t.Booking.wizard;
   const duration = selectedPackage
@@ -57,6 +65,31 @@ const formatPrice = (price: number) =>
       maximumFractionDigits: 0,
     }
   ).format(price);
+
+
+// Honeypot anti-spam protection
+
+const honeypotField = (
+  <div
+    className={styles.honeypot}
+    aria-hidden="true"
+  >
+    <label>
+      Website
+
+      <input
+        type="text"
+        name="contactWebsite"
+        value={contactWebsite}
+        onChange={(e) =>
+          setContactWebsite(e.target.value)
+        }
+        autoComplete="off"
+        tabIndex={-1}
+      />
+    </label>
+  </div>
+);
 
   const nextStep = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -85,9 +118,17 @@ const editStep = (index: number) => {
 // Submit booking
 
 const submitBooking = async () => {
-  if (!BOOKING_API_READY || !consent || isSending || isSent) {
+  if (
+    !BOOKING_API_READY ||
+    !consent ||
+    isSending ||
+    isSent ||
+    submittingRef.current
+  ) {
     return;
   }
+
+  submittingRef.current = true;
 
   setIsSending(true);
   setError('');
@@ -95,16 +136,20 @@ const submitBooking = async () => {
   try {
     const response = await fetch('/api/booking', {
       method: 'POST',
+
       headers: {
         'Content-Type': 'application/json',
       },
+
       body: JSON.stringify({
         booking: {
           ...booking,
           duration,
         },
+
         language,
         consent,
+        contactWebsite,
       }),
     });
 
@@ -120,6 +165,7 @@ const submitBooking = async () => {
     setError(w.sendError);
 
   } finally {
+    submittingRef.current = false;
     setIsSending(false);
   }
 };
@@ -323,7 +369,7 @@ const contactType = (method: string) => {
             <p className={styles.description}>
   {w.reviewNotice}
 </p>
-
+{honeypotField}
 <label className={styles.consent}>
   <input
     type="checkbox"
@@ -368,7 +414,7 @@ const contactType = (method: string) => {
             className={styles.form}
             onSubmit={nextStep}
           >
-
+            {honeypotField}
             {/* Progress */}
 
             <div className={styles.progress}>
