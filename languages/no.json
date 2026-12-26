@@ -9,7 +9,8 @@
     },
     "Hero": {
       "subtitle": "Bryllupsplanlegging og fotografering",
-      "title": "Mer enn et øyeblikk",
+      "title": "Mer enn",
+      "titleSecond": "et øyeblikk",
       "description": "Vi skaper uforglemmelige bryllup og tidløse minner.",
       "primaryAction": "Utforsk pakkene",
       "secondaryAction": "Se porteføljen"
@@ -194,5 +195,52 @@
       "title": "Prisliste for bryllup",
       "description": "Alle pakker, priser og fotograferingsvilkår i ett dokument.",
       "open": "Åpne PDF"
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    "SEO": {
+      "home": {
+        "title": "Bryllupsfotograf i Torrevieja og Costa Blanca",
+        "description": "Profesjonell bryllupsfotografering på Costa Blanca, Costa Cálida, i Alicante, Torrevieja og Murcia. Elegante bryllupsbilder og personlig forberedelse."
+      },
+      "packages": {
+        "justLove": {
+          "title": "Just Love – Intim bryllupsfotografering i Torrevieja",
+          "description": "Tre timer med bryllupsfotografering for intime bryllup og borgerlige vielser. Forberedelsesmøter og profesjonelt redigerte bilder."
+        },
+        "loveStory": {
+          "title": "Love Story – Bryllupsfotografering i Torrevieja",
+          "description": "Seks timer med bryllupsfotografering som foreviger ekte følelser, romantiske portretter og de viktigste øyeblikkene fra feiringen."
+        },
+        "dreamWedding": {
+          "title": "Dream Wedding – Omfattende bryllupsfotografering i Torrevieja",
+          "description": "Ti timer med bryllupsfotografering, personlig forberedelse og en omfattende fotografisk fortelling om bryllupsdagen."
+        }
+      },
+      "portfolio": {
+        "title": "Portefølje for bryllupsfotografering",
+        "description": "Utforsk Wedding Stories sin portefølje med romantiske portretter, intime bryllup og autentiske øyeblikk fra bryllupsfeiringer."
+      }
     }
   }

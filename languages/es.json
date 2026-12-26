@@ -9,7 +9,8 @@
     },
     "Hero": {
       "subtitle": "Organización de bodas y fotografía",
-      "title": "Más allá del momento",
+      "title": "Más allá",
+      "titleSecond": "del momento",
       "description": "Creamos bodas inolvidables y recuerdos eternos.",
       "primaryAction": "Descubrir paquetes",
       "secondaryAction": "Ver portafolio"
@@ -202,6 +203,49 @@
   "title": "Tarifas de boda",
   "description": "Todos los paquetes, precios y condiciones de fotografía en un solo documento.",
   "open": "Abrir PDF"
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"SEO": {
+  "home": {
+    "title": "Fotógrafo de bodas en Torrevieja y Costa Blanca",
+    "description": "Fotografía profesional de bodas en Costa Blanca, Alicante, Torrevieja, Costa Cálida y Murcia. Reportajes elegantes y preparación personalizada."
+  },
+  "packages": {
+    "justLove": {
+      "title": "Just Love – Fotografía de bodas íntimas en Torrevieja",
+      "description": "Tres horas de fotografía para bodas íntimas y ceremonias civiles. Reuniones de preparación y fotografías editadas profesionalmente."
+    },
+    "loveStory": {
+      "title": "Love Story – Fotografía de bodas en Torrevieja",
+      "description": "Seis horas de fotografía de bodas para capturar emociones auténticas, retratos románticos y los momentos más importantes de vuestra celebración."
+    },
+    "dreamWedding": {
+      "title": "Dream Wedding – Reportaje completo de boda en Torrevieja",
+      "description": "Diez horas de fotografía de bodas con preparación personalizada y un reportaje fotográfico completo de vuestro día especial."
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio de fotografía de bodas",
+    "description": "Descubre el portfolio de Wedding Stories: retratos románticos, bodas íntimas y momentos auténticos de celebraciones."
+  }
 }
 
 

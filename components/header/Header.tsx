@@ -28,7 +28,12 @@ type HeaderProps = {
 export default function Header({
   showNavigation = true,
 }: HeaderProps) {
-  const { t, language, setLanguage } = useLang();
+  const {
+    t,
+    language,
+    setLanguage,
+    localizeHref,
+  } = useLang();
 
   const [isOpen, setIsOpen] = useState(false);
   const [activeLink, setActiveLink] = useState('#home');
@@ -41,7 +46,7 @@ export default function Header({
         {/* Logo */}
 
         <Link
-          href="/"
+          href={localizeHref('/')}
           className={styles.logo}
           onClick={() => {
             setIsOpen(false);
@@ -65,7 +70,7 @@ export default function Header({
           {navigation.map(({ key, href }) => (
             <a
               key={href}
-              href={href}
+              href={localizeHref(href)}
               className={`${styles.navLink} ${
                 activeLink === href ? styles.navLinkActive : ''
               }`}

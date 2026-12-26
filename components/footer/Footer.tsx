@@ -57,7 +57,12 @@ const socials = [
 ];
 
 export default function Footer() {
-const { t, language, setLanguage } = useLang();
+  const {
+    t,
+    language,
+    setLanguage,
+    localizeHref,
+  } = useLang();
   return (
     <footer id="contacts" className={styles.footer}>
       <div className={styles.container}>
@@ -69,7 +74,7 @@ const { t, language, setLanguage } = useLang();
           {/* Brand */}
 
           <div className={styles.brand}>
-            <Link href="/" className={styles.logo}>
+            <Link href={localizeHref('/')} className={styles.logo}>
               <span>WEDDING</span>
               <span>STORIES</span>
             </Link>
@@ -88,7 +93,7 @@ const { t, language, setLanguage } = useLang();
             {navigation.map(({ key, href }) => (
               <a
                 key={key}
-                href={href}
+                href={localizeHref(href)}
                 className={styles.navLink}
               >
                 {t.Navigation[key]}

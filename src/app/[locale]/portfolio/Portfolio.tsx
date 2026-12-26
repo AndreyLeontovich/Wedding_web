@@ -4,16 +4,16 @@ import { useState, useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 
-import Header from '../../../components/header/Header';
-import Footer from '../../../components/footer/Footer';
+import Header from '@root/components/header/Header';
+import Footer from '@root/components/footer/Footer';
 
-import { useLang } from '../../../store/langSettingsContext';
-import { portfolioPhotos } from '../../../data/portfolio';
+import { useLang } from '@root/store/langSettingsContext';
+import { portfolioPhotos } from '@root/data/portfolio';
 
 import styles from './Portfolio.module.scss';
 
 export default function PortfolioPage() {
-  const { t } = useLang();
+  const { t, localizeHref } = useLang();
 
   const [activePhoto, setActivePhoto] =
     useState<number | null>(null);
@@ -67,7 +67,7 @@ export default function PortfolioPage() {
 
           {/* Back link */}
 
-          <Link href="/" className={styles.backLink}>
+          <Link href={localizeHref('/')} className={styles.backLink}>
             ← {t.Navigation.home}
           </Link>
 

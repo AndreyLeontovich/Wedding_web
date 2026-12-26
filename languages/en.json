@@ -10,6 +10,7 @@
     "Hero": {
       "subtitle": "Wedding planning & photography",
       "title": "Beyond the moment",
+      "titleSecond": "the moment",
       "description": "We create unforgettable weddings and timeless memories.",
       "primaryAction": "Explore packages",
       "secondaryAction": "View portfolio"
@@ -196,6 +197,52 @@
   "title": "Wedding price list",
   "description": "All packages, prices and photography terms in one document.",
   "open": "Open PDF"
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"SEO": {
+  "home": {
+    "title": "Wedding Photographer in Torrevieja & Costa Blanca",
+    "description": "Professional wedding photography across Costa Blanca, Alicante, Torrevieja, Costa Cálida and Murcia. Elegant wedding stories and personal preparation."
+  },
+  "packages": {
+    "justLove": {
+      "title": "Just Love – Intimate Wedding Photography in Torrevieja",
+      "description": "Three hours of wedding photography for intimate celebrations and civil ceremonies. Personal preparation meetings and professionally edited photographs."
+    },
+    "loveStory": {
+      "title": "Love Story – Wedding Photography in Torrevieja",
+      "description": "Six hours of wedding photography capturing authentic emotions, romantic portraits and the most important moments of your celebration."
+    },
+    "dreamWedding": {
+      "title": "Dream Wedding – Full Wedding Photography in Torrevieja",
+      "description": "Ten hours of wedding photography with personal preparation and a comprehensive photographic story of your wedding day."
+    }
+  },
+  "portfolio": {
+    "title": "Wedding Photography Portfolio",
+    "description": "Explore Wedding Stories' wedding photography portfolio, featuring romantic portraits, intimate celebrations and authentic wedding moments."
+  }
 }
 
 

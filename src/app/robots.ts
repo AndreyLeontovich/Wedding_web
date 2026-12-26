@@ -1,0 +1,19 @@
+import type { MetadataRoute } from 'next';
+
+import { getSiteUrl } from '@root/data/seo';
+
+export default function robots(): MetadataRoute.Robots {
+  const siteUrl = getSiteUrl();
+
+  return {
+    rules: {
+      userAgent: '*',
+      allow: '/',
+      disallow: '/api/',
+    },
+
+    sitemap: siteUrl
+      ? `${siteUrl}/sitemap.xml`
+      : undefined,
+  };
+}

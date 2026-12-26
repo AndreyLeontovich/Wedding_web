@@ -4,11 +4,11 @@ import { useParams, notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 
-import Header from '../../../../components/header/Header';
-import Footer from '../../../../components/footer/Footer';
+import Header from '@root/components/header/Header';
+import Footer from '@root/components/footer/Footer';
 
-import { useLang } from '../../../../store/langSettingsContext';
-import { packages } from '../../../../data/packages';
+import { useLang } from '@root/store/langSettingsContext';
+import { packages } from '@root/data/packages';
 
 import styles from './Package.module.scss';
 
@@ -16,7 +16,7 @@ import styles from './Package.module.scss';
 
 export default function PackagePage() {
   const { id } = useParams<{ id: string }>();
-  const { t, language } = useLang();
+  const { t, language, localizeHref } = useLang();
 
   const selectedPackage = packages.find(
     (item) => item.id === id
@@ -68,7 +68,7 @@ export default function PackagePage() {
             <div className={styles.heroContent}>
 
               <Link
-                href="/#services"
+                href={localizeHref('/#services')}
                 className={styles.backLink}
               >
                 ← {text.back}
@@ -338,7 +338,7 @@ export default function PackagePage() {
               </Link>
 
               <Link
-                href="/#services"
+                href={localizeHref('/#services')}
                 className={styles.backLink}
               >
                 ← {text.back}

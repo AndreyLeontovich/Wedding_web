@@ -20,7 +20,7 @@ const images = [
 ];
 
 export default function Portfolio() {
-  const { t } = useLang();
+  const { t, localizeHref } = useLang();
 
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -84,7 +84,7 @@ export default function Portfolio() {
           </p>
 
           <Link
-            href="/portfolio"
+            href={localizeHref('/portfolio')}
             className={styles.link}
           >
             {t.Portfolio.viewAll}

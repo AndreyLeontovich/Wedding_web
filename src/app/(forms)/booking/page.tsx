@@ -1,7 +1,7 @@
 
 'use client';
 import { useState, Suspense, type FormEvent } from 'react';
-import { packages } from '../../../data/packages';
+import { packages } from '@root/data/packages';
 import { useSearchParams } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -11,9 +11,9 @@ import {
   useBooking,
   packageIds,
   type BookingData,
-} from '../../../store/bookingContext';
+} from '@root/store/bookingContext';
 
-import { useLang } from '../../../store/langSettingsContext';
+import { useLang } from '@root/store/langSettingsContext';
 
 import styles from './Booking.module.scss';
 
@@ -33,7 +33,7 @@ function BookingForm() {
   const selectedPackage = packages.find(
     (item) => item.id === booking.package
   );
-  const { t, language, setLanguage } = useLang();
+  const { t, language, setLanguage, localizeHref } = useLang();
 
   const [step, setStep] = useState(0);
   const [isReview, setIsReview] = useState(false);
@@ -185,12 +185,12 @@ const contactType = (method: string) => {
         {/* Header */}
 
         <div className={styles.header}>
-          <Link href="/" className={styles.homeLink}>
+          <Link href={localizeHref('/')} className={styles.homeLink}>
             <span aria-hidden="true">←</span>
             <span>{t.Navigation.home}</span>
           </Link>
 
-          <Link href="/" className={styles.logo}>
+          <Link href={localizeHref('/')} className={styles.logo}>
             WEDDING STORIES
           </Link>
 
@@ -246,7 +246,7 @@ const contactType = (method: string) => {
             </p>
 
             <Link
-              href="/"
+              href={localizeHref('/')}
               className={`${styles.nextButton} ${styles.returnButton}`}
             >
               {w.returnHome}

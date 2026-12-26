@@ -9,7 +9,7 @@ import { useLang } from '../../store/langSettingsContext';
 import { packages } from '../../data/packages';
 
 export default function Packages() {
-  const { t, language } = useLang();
+  const { t, language, localizeHref } = useLang();
 
   const formatPrice = (price: number) =>
     new Intl.NumberFormat(
@@ -103,7 +103,7 @@ export default function Packages() {
                   </div>
 
                   <Link
-                    href={item.href}
+                    href={localizeHref(item.href)}
                     className={styles.button}
                   >
                     {t.Packages.selectPackage}
