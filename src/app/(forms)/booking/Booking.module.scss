@@ -934,3 +934,28 @@ $border: #49443d;
   overflow: hidden;
   pointer-events: none;
 }
+
+.privacyLink {
+  display: inline-block;
+
+  margin-top: 8px;
+
+  color: #b49a72;
+
+  font-size: 13px;
+  line-height: 1.5;
+
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  transition: color 0.25s ease;
+
+  &:hover {
+    color: #ede8df;
+  }
+
+  &:focus-visible {
+    outline: 1px solid #b49a72;
+    outline-offset: 4px;
+  }
+}

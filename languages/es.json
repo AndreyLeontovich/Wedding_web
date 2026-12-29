@@ -159,7 +159,14 @@
 "Footer": {
   "tagline": "Organización de bodas y fotografía",
   "navigationLabel": "Navegación del pie de página",
-  "rights": "Todos los derechos reservados."
+  "rights": "Todos los derechos reservados.",
+  "legal": {
+    "label": "Información legal",
+    "notice": "Aviso Legal",
+    "privacy": "Política de Privacidad",
+    "cookies": "Política de Cookies",
+    "terms": "Condiciones del Servicio"
+  }
 },
 
 "PackagePage": {

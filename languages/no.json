@@ -151,7 +151,14 @@
     "Footer": {
       "tagline": "Bryllupsplanlegging og fotografering",
       "navigationLabel": "Navigasjon i bunnteksten",
-      "rights": "Alle rettigheter forbeholdt."
+      "rights": "Alle rettigheter forbeholdt.",
+      "legal": {
+        "label": "Juridisk informasjon",
+        "notice": "Juridisk informasjon",
+        "privacy": "Personvernerklæring",
+        "cookies": "Retningslinjer for informasjonskapsler",
+        "terms": "Tjenestevilkår"
+      }
     },
 
     "PackagePage": {

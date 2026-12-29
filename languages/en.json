@@ -153,7 +153,14 @@
 "Footer": {
   "tagline": "Wedding planning & photography",
   "navigationLabel": "Footer navigation",
-  "rights": "All rights reserved."
+  "rights": "All rights reserved.",
+  "legal": {
+    "label": "Legal information",
+    "notice": "Legal Notice",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy",
+    "terms": "Terms of Service"
+  }
 },
 
 "PackagePage": {

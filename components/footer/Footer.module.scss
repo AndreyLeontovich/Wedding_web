@@ -376,3 +376,59 @@ $dark: #151412;
     transition: none;
   }
 }
+
+
+/* Legal documents */
+
+.bottom {
+  flex-direction: column;
+  gap: 18px;
+}
+
+.legalLinks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 12px 24px;
+  width: 100%;
+}
+
+.legalLink {
+  color: rgba($white, 0.7);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+
+  &:hover {
+    color: $gold;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  &:focus-visible {
+    outline: 1px solid $gold;
+    outline-offset: 4px;
+  }
+}
+
+@media (max-width: 767px) {
+  .legalLinks {
+    max-width: 400px;
+    gap: 12px 20px;
+  }
+
+  .legalLink {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .legalLink {
+    transition: none;
+  }
+}

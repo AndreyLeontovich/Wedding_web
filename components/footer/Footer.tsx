@@ -14,7 +14,24 @@ const navigation = [
 
 const languages = ['en', 'ru', 'es', 'no'] as const;
 
-
+const legalDocuments = [
+  {
+    key: 'notice',
+    file: 'legal-notice.pdf',
+  },
+  {
+    key: 'privacy',
+    file: 'privacy-policy.pdf',
+  },
+  {
+    key: 'cookies',
+    file: 'cookie-policy.pdf',
+  },
+  {
+    key: 'terms',
+    file: 'terms-of-service.pdf',
+  },
+] as const;
 
 export default function Footer() {
   const {
@@ -126,6 +143,22 @@ export default function Footer() {
         {/* Copyright */}
 
         <div className={styles.bottom}>
+        <nav
+  className={styles.legalLinks}
+  aria-label={t.Footer.legal.label}
+>
+  {legalDocuments.map(({ key, file }) => (
+    <a
+      key={key}
+      href={`/legal/${language}/${file}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={styles.legalLink}
+    >
+      {t.Footer.legal[key]}
+    </a>
+  ))}
+</nav>
           <p className={styles.copyright}>
             © {new Date().getFullYear()} Wedding Stories.
             {' '}

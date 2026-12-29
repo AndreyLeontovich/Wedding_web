@@ -380,6 +380,14 @@ const contactType = (method: string) => {
 
   <span>{w.consent}</span>
 </label>
+<a
+  href={`/legal/${language}/privacy-policy.pdf`}
+  target="_blank"
+  rel="noopener noreferrer"
+  className={styles.privacyLink}
+>
+  {t.Footer.legal.privacy}
+</a>
 
 {error && (
   <p className={styles.error} role="alert">
